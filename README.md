@@ -13,6 +13,8 @@ Mobil (Android), Linux / SteamOS (Legion Go S, Steam Deck) a Windows PC.
 
 > Hotová appka je v časti **Releases** (odkazy vyššie). Toto repo obsahuje len vydania – zdrojový kód je súkromný.
 
+> 📖 **[Všetky príkazy a návod (PRIKAZY.md)](https://github.com/havetkin-cyber/alexia-ai-releas/blob/main/PRIKAZY.md)** – kalendár, pripomienky, pamäť, obrázky, videá, ovládanie.
+
 ## Čo appka vie
 
 ✅ = mobil (Android) · 🖥 = Linux / SteamOS a Windows
